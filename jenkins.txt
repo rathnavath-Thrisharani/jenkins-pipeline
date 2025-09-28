@@ -1,0 +1,27 @@
+(
+echo pipeline {
+echo     agent any
+echo
+echo     stages {
+echo         stage('Build') {
+echo             steps {
+echo                 echo 'Building Docker image...'
+echo                 sh 'docker build -t my-app .'
+echo             }
+echo         }
+echo
+echo         stage('Test') {
+echo             steps {
+echo                 echo 'Running tests...'
+echo             }
+echo         }
+echo
+echo         stage('Deploy') {
+echo             steps {
+echo                 echo 'Deploying the app...'
+echo                 sh 'docker run -d -p 3000:3000 my-app'
+echo             }
+echo         }
+echo     }
+echo }
+) > Jenkinsfile

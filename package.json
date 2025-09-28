@@ -1,0 +1,9 @@
+echo {^
+"^name^": "^jenkins-pipeline-app^",^
+"^version^": "^1.0.0^",^
+"^description^": "^Simple Node.js app for Jenkins CI/CD pipeline^",^
+"^main^": "^index.js^",^
+"^scripts^": { "^start^": "^node index.js^" },^
+"^author^": "^Rathnavath Thrisharani^",^
+"^license^": "^ISC^"^
+} > package.json
